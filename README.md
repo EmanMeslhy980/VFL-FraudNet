@@ -2,7 +2,6 @@
 
 **Does Vertical Federated Learning Help Healthcare Provider Fraud Detection? An Empirical Study of Gains, Robustness and Privacy Costs**
 
-Eman M. Mohamed and Ahmed S. Sakr, Faculty of Computers and Information, Menoufia University, Egypt.
 
 This repository holds the code, notebook and per-seed results behind the paper. It is an **empirical evaluation** of vertical federated learning (VFL) for ranking healthcare providers by fraud risk. It is not a deployed system and not a new architecture.
 
