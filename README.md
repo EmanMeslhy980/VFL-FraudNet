@@ -20,7 +20,7 @@ VFL-FraudNet is a split-learning design with three parties that hold **different
 Each party trains a local bottom model and sends only a 192-dimensional embedding to the insurer. The insurer runs a transformer top model, computes the loss and returns gradients with respect to the embeddings. Raw features never leave their owner.
 
 The data are the public Kaggle *Healthcare Provider Fraud Detection Analysis* benchmark (5,410 providers, 9.4% flagged `PotentialFraud`). **The vertical partition is simulated** from the source files; it does not describe a real insurer or consortium. The flags are treated as "potential fraud", not adjudicated fraud.
-
+Privacy-Preserving Healthcare Fraud Architecture.png
 ## Components
 
 - **Split learning (VFL):** embedding-level aggregation, no weight averaging. Variants: transformer top, MLP top, fully linear (vertical logistic regression).
