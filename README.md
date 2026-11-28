@@ -60,6 +60,4 @@ Trained models are triage tools for human review, not for automated sanctions.
 
 If you use this code, please cite the paper (add the final reference here once published).
 
-## License
 
-Code: MIT. The Kaggle dataset is CC0 1.0. The CMS/LEIE-derived labels follow their own licence (CC BY-NC 4.0) and are not included.
