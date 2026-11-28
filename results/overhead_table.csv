@@ -1,0 +1,3 @@
+setting,sec_per_epoch,MB_exchanged_per_epoch,hardware
+Centralized NN,0.08747363090515137,0.0,Tesla T4 | torch 2.14.1+cu130
+VFL + Risk + ZT,0.4905104637145996,16.61952,Tesla T4 | torch 2.14.1+cu130

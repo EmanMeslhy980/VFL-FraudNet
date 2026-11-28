@@ -1,0 +1,102 @@
+{
+  "unit": "provider",
+  "N": 5410,
+  "prevalence": 0.09353049907578559,
+  "n_flagged_providers": 506,
+  "with_inpatient": 2092,
+  "with_outpatient": 5012,
+  "features": {
+    "hospital": [
+      "ip_claims",
+      "ip_benes",
+      "ip_reimb_sum",
+      "ip_reimb_mean",
+      "ip_reimb_max",
+      "ip_reimb_std",
+      "ip_deduct_mean",
+      "ip_claim_days_mean",
+      "ip_dx_mean",
+      "ip_px_mean",
+      "ip_phys_per_claim",
+      "ip_attending_unique",
+      "ip_operating_unique",
+      "ip_claims_per_bene",
+      "ip_claims_per_attending",
+      "ip_los_mean",
+      "ip_drg_unique",
+      "ip_present"
+    ],
+    "insurer": [
+      "ins_age",
+      "ins_dead",
+      "ins_n_chronic",
+      "ins_renal",
+      "ins_gender",
+      "ins_NoOfMonths_PartACov",
+      "ins_NoOfMonths_PartBCov",
+      "ins_IPAnnualReimbursementAmt",
+      "ins_IPAnnualDeductibleAmt",
+      "ins_OPAnnualReimbursementAmt",
+      "ins_OPAnnualDeductibleAmt",
+      "ins_n_benes"
+    ],
+    "outpatient": [
+      "op_claims",
+      "op_benes",
+      "op_reimb_sum",
+      "op_reimb_mean",
+      "op_reimb_max",
+      "op_reimb_std",
+      "op_deduct_mean",
+      "op_claim_days_mean",
+      "op_dx_mean",
+      "op_px_mean",
+      "op_phys_per_claim",
+      "op_attending_unique",
+      "op_operating_unique",
+      "op_claims_per_bene",
+      "op_claims_per_attending",
+      "op_present"
+    ]
+  },
+  "config": {
+    "H": 192,
+    "BS": 128,
+    "LR": 0.001,
+    "WD": 0.0001,
+    "EPOCHS": 80,
+    "PATIENCE": 12,
+    "ALPHA": 2.0,
+    "BETA": 10.0,
+    "TAU_R": 0.3,
+    "HFL_CLIENTS": 10,
+    "HFL_LOCAL_EPOCHS": 1,
+    "HFL_BS": 32,
+    "POISON_SCALE": -5.0,
+    "F_ASSUMED": 3,
+    "ZT_TAU": 3.0,
+    "ZT_LMIN": 0.05,
+    "VFL_ATTACK_START": 10,
+    "PARTY_DROPOUT": 0.1,
+    "DP_C": 1.0,
+    "DP_CG": 1.0,
+    "DP_DELTA": 1e-05,
+    "SEEDS_MAIN": [
+      42,
+      123,
+      456,
+      789,
+      1011
+    ],
+    "SEEDS_COMP": [
+      42,
+      123,
+      456
+    ],
+    "IMB_PREV": [
+      "natural",
+      0.05,
+      0.025
+    ]
+  }
+}

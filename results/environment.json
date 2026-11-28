@@ -1,0 +1,12 @@
+{
+  "Python": "3.13.16",
+  "OS": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "torch": "2.14.1+cu130",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "scipy": "1.16.3",
+  "sklearn": "1.6.1",
+  "opacus": "1.6.0",
+  "CUDA": "13.0",
+  "GPU": "Tesla T4"
+}
