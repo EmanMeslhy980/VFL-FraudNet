@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering\small
+\caption{Classical classifiers re-run on the pooled features (same splits, 0.5 threshold) (5 seeds).}
+\label{tab:tab3_baselines}
+\begin{tabular}{lrrrrrr}
+\toprule
+Model & Acc. & Prec. & Rec. & F1 & ROC-AUC & PR-AUC \\
+\midrule
+Logistic regression & 93.03\,$\pm$\,0.95 & 67.81\,$\pm$\,5.87 & 47.52\,$\pm$\,8.01 & 55.80\,$\pm$\,7.54 & 0.938\,$\pm$\,0.010 & 0.659\,$\pm$\,0.052 \\
+k-NN (k=5) & 92.40\,$\pm$\,0.64 & 64.00\,$\pm$\,4.47 & 41.98\,$\pm$\,6.05 & 50.63\,$\pm$\,5.75 & 0.862\,$\pm$\,0.024 & 0.502\,$\pm$\,0.059 \\
+Decision tree (depth 10) & 91.77\,$\pm$\,0.69 & 56.68\,$\pm$\,4.49 & 51.88\,$\pm$\,2.28 & 54.12\,$\pm$\,2.78 & 0.730\,$\pm$\,0.061 & 0.419\,$\pm$\,0.046 \\
+Hist. gradient boosting & 93.48\,$\pm$\,0.77 & 71.05\,$\pm$\,4.72 & 50.69\,$\pm$\,6.98 & 59.03\,$\pm$\,5.93 & 0.937\,$\pm$\,0.009 & 0.696\,$\pm$\,0.043 \\
+Random forest (depth 25, 1000 trees) & 93.57\,$\pm$\,0.50 & 73.46\,$\pm$\,3.26 & 48.71\,$\pm$\,5.87 & 58.43\,$\pm$\,4.63 & 0.941\,$\pm$\,0.012 & 0.705\,$\pm$\,0.045 \\
+\bottomrule
+\end{tabular}
+\end{table}

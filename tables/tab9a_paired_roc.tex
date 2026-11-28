@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering\small
+\caption{Paired roc-auc differences (A$-$B): per-seed $t$-test, Nadeau--Bengio ($p_{NB}$), Holm within the family ($p_{NB+H}$). Bootstrap CIs: see significance\_table.csv.}
+\label{tab:tab9a_paired_roc}
+\begin{tabular}{lrrrr}
+\toprule
+Comparison & $\Delta$ & $p$ & $p_{NB}$ & $p_{NB+H}$ \\
+\midrule
+VFL all three $-$ Insurer only & +0.042 & $<$0.001 & $<$0.001 & 0.007 \\
+VFL ins.+inpatient $-$ Insurer only & +0.038 & $<$0.001 & 0.002 & 0.013 \\
+VFL ins.+outpatient $-$ Insurer only & +0.005 & 0.27 & 0.47 & 1.00 \\
+VFL all three $-$ ins.+inpatient & +0.004 & 0.24 & 0.45 & 1.00 \\
+VFL all three $-$ Centralised NN & +0.000 & 0.85 & 0.91 & 1.00 \\
+VFL all three $-$ Logistic Regr. (centr.) & -0.007 & 0.013 & 0.060 & 0.36 \\
+VFL linear $-$ VFL all three & +0.002 & 0.083 & 0.23 & 1.00 \\
+VFL MLP top $-$ VFL all three & +0.000 & 0.70 & 0.81 & 1.00 \\
+\bottomrule
+\end{tabular}
+\end{table}

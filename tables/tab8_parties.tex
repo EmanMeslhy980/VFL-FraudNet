@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering\small
+\caption{Contribution of each party and of model complexity (5 seeds).}
+\label{tab:tab8_parties}
+\begin{tabular}{lrrrr}
+\toprule
+Model & ROC-AUC & PR-AUC & Rec. & Rec.@10\% \\
+\midrule
+Insurer only & 0.889\,$\pm$\,0.011 & 0.572\,$\pm$\,0.039 & 39.60\,$\pm$\,9.07 & 56.04\,$\pm$\,4.62 \\
+Insurer only, LR & 0.895\,$\pm$\,0.017 & 0.558\,$\pm$\,0.055 & 32.28\,$\pm$\,4.52 & 53.66\,$\pm$\,5.12 \\
+VFL: insurer + inpatient & 0.927\,$\pm$\,0.015 & 0.631\,$\pm$\,0.084 & 39.41\,$\pm$\,8.73 & 61.58\,$\pm$\,7.65 \\
+VFL: insurer + outpatient & 0.894\,$\pm$\,0.014 & 0.570\,$\pm$\,0.034 & 42.18\,$\pm$\,16.25 & 59.21\,$\pm$\,3.00 \\
+VFL: all three & 0.932\,$\pm$\,0.012 & 0.652\,$\pm$\,0.051 & 48.51\,$\pm$\,13.77 & 62.18\,$\pm$\,3.66 \\
+VFL, MLP top & 0.932\,$\pm$\,0.010 & 0.665\,$\pm$\,0.029 & 37.03\,$\pm$\,17.41 & 63.37\,$\pm$\,3.13 \\
+VFL, linear & 0.934\,$\pm$\,0.010 & 0.649\,$\pm$\,0.052 & 48.12\,$\pm$\,9.67 & 61.39\,$\pm$\,2.52 \\
+Centralised NN & 0.931\,$\pm$\,0.011 & 0.668\,$\pm$\,0.052 & 52.48\,$\pm$\,8.16 & 62.77\,$\pm$\,4.24 \\
+Logistic Regression (centr.) & 0.938\,$\pm$\,0.010 & 0.659\,$\pm$\,0.052 & 47.52\,$\pm$\,8.01 & 62.97\,$\pm$\,3.02 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,24 @@
+\begin{table}[t]
+\centering\small
+\caption{Experiment map: configuration of every experiment and the baselines it produced. ``Mixed'' = varies by row (e.g.\ gate only in some models). Differences between baselines are explained by seeds, normalisation or stopping rule; identical computations agree exactly (Sec.~reproducibility).}
+\label{tab:exp_map}
+\begin{tabular}{lrccccccc}
+\toprule
+Experiment & Seeds & Gate & Early stop & Norm & Top & Insurer ROC & VFL ROC & Determ. \\
+\midrule
+Presence / volume / content ablation & 5 & No & Yes & Batch & transformer & 0.889 & 0.932 & Yes \\
+Classical baselines (pooled features) & 5 & No & No & -- & -- & -- & -- & No \\
+Feature-level DP & 3 & Yes & No & Layer & transformer & -- & -- & Yes \\
+Party ablation and architectures & 5 & No & Yes & Batch & Mixed & 0.889 & 0.932 & Yes \\
+Risk-gate ablation (fixed 20 epochs) & 5 & Mixed & No & Batch & Mixed & -- & -- & No \\
+Multi-epoch gradient-averaging attack (simplified harness) & 3 & Yes & No & Batch & transformer & -- & -- & No \\
+HFL poisoning (10 clients) & 3 & No & Mixed & Batch & -- & -- & -- & Yes \\
+Gate / class weights vs prevalence & 5 & Mixed & Yes & Batch & transformer & -- & 0.932 & Yes \\
+Single inpatient claim-count feature & 5 & No & Yes & Batch & -- & -- & -- & No \\
+Label leakage, main protocol (epoch-1 gradient norm) & 5 & No & Yes & Batch & transformer & -- & -- & No \\
+Main comparison & 5 & Mixed & Yes & Batch & transformer & 0.889 & 0.932 & Yes \\
+VFL malicious passive parties & 5 & Yes & Mixed & Batch & transformer & -- & -- & Yes \\
+Within-presence evaluation & 5 & No & Yes & Batch & transformer & 0.889 & 0.932 & No \\
+\bottomrule
+\end{tabular}
+\end{table}

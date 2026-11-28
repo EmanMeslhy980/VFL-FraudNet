@@ -1,0 +1,23 @@
+\begin{table}[t]
+\centering\small
+\caption{VFL with malicious passive parties. Attacked rows use final models (no early stopping); compare undefended vs.\ ZT only within the attacked block. ``Masked'' = masked checks (5 seeds).}
+\label{tab:tab12_vfl_attacks}
+\begin{tabular}{lrrr}
+\toprule
+Model & Masked & ROC-AUC & PR-AUC \\
+\midrule
+none / - / none & 0\,$\pm$\,0 & 0.931\,$\pm$\,0.012 & 0.650\,$\pm$\,0.053 \\
+none / - / ZT & 0\,$\pm$\,0 & 0.931\,$\pm$\,0.012 & 0.650\,$\pm$\,0.053 \\
+noise / hospital / none & 0\,$\pm$\,0 & 0.880\,$\pm$\,0.029 & 0.565\,$\pm$\,0.048 \\
+noise / hospital / ZT & 1891\,$\pm$\,0 & 0.874\,$\pm$\,0.024 & 0.504\,$\pm$\,0.023 \\
+noise / outpatient / none & 0\,$\pm$\,0 & 0.921\,$\pm$\,0.013 & 0.615\,$\pm$\,0.061 \\
+noise / outpatient / ZT & 1891\,$\pm$\,0 & 0.912\,$\pm$\,0.011 & 0.610\,$\pm$\,0.067 \\
+noise / hospital+outpatient / none & 0\,$\pm$\,0 & 0.870\,$\pm$\,0.024 & 0.546\,$\pm$\,0.018 \\
+noise / hospital+outpatient / ZT & 3782\,$\pm$\,0 & 0.869\,$\pm$\,0.014 & 0.501\,$\pm$\,0.026 \\
+scale / hospital / none & 0\,$\pm$\,0 & 0.919\,$\pm$\,0.025 & 0.639\,$\pm$\,0.077 \\
+scale / hospital / ZT & 1891\,$\pm$\,0 & 0.865\,$\pm$\,0.018 & 0.508\,$\pm$\,0.015 \\
+shuffle / hospital / none & 0\,$\pm$\,0 & 0.877\,$\pm$\,0.023 & 0.544\,$\pm$\,0.030 \\
+shuffle / hospital / ZT & 0\,$\pm$\,0 & 0.877\,$\pm$\,0.023 & 0.544\,$\pm$\,0.030 \\
+\bottomrule
+\end{tabular}
+\end{table}

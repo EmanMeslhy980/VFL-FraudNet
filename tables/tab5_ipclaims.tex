@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering\small
+\caption{Insurer features plus one inpatient claim-count feature.}
+\label{tab:tab5_ipclaims}
+\begin{tabular}{lcccccc}
+\toprule
+Features & ROC NN & ROC LR & ROC GBM & PR NN & PR LR & PR GBM \\
+\midrule
+Insurer only & 0.889\,$\pm$\,0.011 & 0.895\,$\pm$\,0.017 & 0.881\,$\pm$\,0.010 & 0.572\,$\pm$\,0.039 & 0.558\,$\pm$\,0.055 & 0.544\,$\pm$\,0.024 \\
++ ip claims & 0.914\,$\pm$\,0.014 & 0.917\,$\pm$\,0.013 & 0.912\,$\pm$\,0.010 & 0.641\,$\pm$\,0.055 & 0.602\,$\pm$\,0.061 & 0.611\,$\pm$\,0.037 \\
++ ip claims + ip present & 0.915\,$\pm$\,0.010 & 0.917\,$\pm$\,0.013 & 0.912\,$\pm$\,0.010 & 0.626\,$\pm$\,0.041 & 0.603\,$\pm$\,0.061 & 0.611\,$\pm$\,0.037 \\
++ ip claims + op claims & 0.920\,$\pm$\,0.012 & 0.918\,$\pm$\,0.013 & 0.916\,$\pm$\,0.009 & 0.644\,$\pm$\,0.055 & 0.602\,$\pm$\,0.061 & 0.634\,$\pm$\,0.030 \\
+ip claims alone (no model) & 0.856\,$\pm$\,0.022 & -- & -- & 0.570\,$\pm$\,0.060 & -- & -- \\
+VFL, all three parties & 0.932\,$\pm$\,0.012 & -- & -- & 0.652\,$\pm$\,0.051 & -- & -- \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering\small
+\caption{Provider-level fraud detection (mean $\pm$ s.d. over seeds) (5 seeds).}
+\label{tab:tab4_main}
+\begin{tabular}{lrrrrrr}
+\toprule
+Model & ROC-AUC & PR-AUC & Macro-F1 & Prec. & Rec. & Rec.@10\% \\
+\midrule
+Centralised NN (pooled) & 0.931\,$\pm$\,0.011 & 0.668\,$\pm$\,0.052 & 77.54\,$\pm$\,3.62 & 68.01\,$\pm$\,8.34 & 52.48\,$\pm$\,8.16 & 62.77\,$\pm$\,4.24 \\
+Logistic Regression (centralised) & 0.938\,$\pm$\,0.010 & 0.659\,$\pm$\,0.052 & 76.01\,$\pm$\,4.02 & 67.81\,$\pm$\,5.87 & 47.52\,$\pm$\,8.01 & 62.97\,$\pm$\,3.02 \\
+Gradient Boosting (centralised) & 0.937\,$\pm$\,0.009 & 0.696\,$\pm$\,0.043 & 77.74\,$\pm$\,3.16 & 71.05\,$\pm$\,4.72 & 50.69\,$\pm$\,6.98 & 66.53\,$\pm$\,4.50 \\
+Insurer only & 0.889\,$\pm$\,0.011 & 0.572\,$\pm$\,0.039 & 72.25\,$\pm$\,3.72 & 65.25\,$\pm$\,6.96 & 39.60\,$\pm$\,9.07 & 56.04\,$\pm$\,4.62 \\
+HFL FedAvg, IID & 0.928\,$\pm$\,0.013 & 0.659\,$\pm$\,0.057 & 72.83\,$\pm$\,3.69 & 78.51\,$\pm$\,6.38 & 36.24\,$\pm$\,6.63 & 63.76\,$\pm$\,4.68 \\
+HFL FedAvg, Dir(0.5) & 0.920\,$\pm$\,0.017 & 0.614\,$\pm$\,0.083 & 62.56\,$\pm$\,12.16 & 61.34\,$\pm$\,38.97 & 23.96\,$\pm$\,23.48 & 59.41\,$\pm$\,6.53 \\
+VFL (split learning) & 0.932\,$\pm$\,0.012 & 0.652\,$\pm$\,0.051 & 74.78\,$\pm$\,3.98 & 64.76\,$\pm$\,8.92 & 48.51\,$\pm$\,13.77 & 62.18\,$\pm$\,3.66 \\
+VFL + risk gate & 0.931\,$\pm$\,0.012 & 0.650\,$\pm$\,0.053 & 69.04\,$\pm$\,5.91 & 75.49\,$\pm$\,11.14 & 31.09\,$\pm$\,14.80 & 62.97\,$\pm$\,3.87 \\
+\bottomrule
+\end{tabular}
+\end{table}

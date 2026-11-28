@@ -1,0 +1,15 @@
+\begin{table}[t]
+\centering\small
+\caption{Gate and class weights at 5.0\% fraud prevalence. FPR = 100 $-$ legit recall (5 seeds).}
+\label{tab:tab10_imbalance_5.0}
+\begin{tabular}{lrrrrrr}
+\toprule
+Model & ROC-AUC & PR-AUC & Rec. & Prec. & FPR & Rec.@10\% \\
+\midrule
+VFL & 0.929\,$\pm$\,0.013 & 0.511\,$\pm$\,0.082 & 22.69\,$\pm$\,17.38 & 45.46\,$\pm$\,26.87 & 0.9\,$\pm$\,0.8 & 70.38\,$\pm$\,4.83 \\
+VFL + Risk gate & 0.927\,$\pm$\,0.008 & 0.506\,$\pm$\,0.083 & 23.08\,$\pm$\,14.46 & 53.95\,$\pm$\,31.82 & 0.6\,$\pm$\,0.4 & 70.77\,$\pm$\,2.11 \\
+VFL + class weights & 0.922\,$\pm$\,0.013 & 0.513\,$\pm$\,0.073 & 79.62\,$\pm$\,7.01 & 26.97\,$\pm$\,5.60 & 12.2\,$\pm$\,4.1 & 72.31\,$\pm$\,1.72 \\
+VFL + Risk gate + class weights & 0.922\,$\pm$\,0.013 & 0.481\,$\pm$\,0.051 & 81.15\,$\pm$\,4.59 & 24.64\,$\pm$\,4.52 & 13.8\,$\pm$\,4.4 & 69.62\,$\pm$\,3.70 \\
+\bottomrule
+\end{tabular}
+\end{table}

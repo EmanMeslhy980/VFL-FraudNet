@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering\small
+\caption{Risk-gate ablation (fixed 20 epochs, final-epoch test metrics). $\Delta$ vs.\ the matching no-gate model.}
+\label{tab:tab_gate_ablation}
+\begin{tabular}{lrrrr}
+\toprule
+Variant & ROC-AUC & PR-AUC & $\Delta$ROC & $\Delta$PR \\
+\midrule
+no gate & 0.921\,$\pm$\,0.019 & 0.614\,$\pm$\,0.079 & -- & -- \\
+standard gate & 0.922\,$\pm$\,0.016 & 0.640\,$\pm$\,0.075 & +0.0009 ($p_{NB}$=0.92) & +0.0261 ($p_{NB}$=0.42) \\
+gate tau0 & 0.926\,$\pm$\,0.010 & 0.650\,$\pm$\,0.073 & +0.0048 ($p_{NB}$=0.54) & +0.0359 ($p_{NB}$=0.14) \\
+mlp top no gate & 0.925\,$\pm$\,0.014 & 0.639\,$\pm$\,0.035 & -- & -- \\
+mlp top with gate & 0.916\,$\pm$\,0.021 & 0.626\,$\pm$\,0.045 & -0.0084 ($p_{NB}$=0.38) & -0.0133 ($p_{NB}$=0.21) \\
+\bottomrule
+\end{tabular}
+\end{table}

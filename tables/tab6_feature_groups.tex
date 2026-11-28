@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering\small
+\caption{VFL with the insurer and one passive party restricted to a feature group (5 seeds).}
+\label{tab:tab6_feature_groups}
+\begin{tabular}{lrrrrr}
+\toprule
+Model & ROC-AUC & PR-AUC & Prec. & Rec. & Rec.@10\% \\
+\midrule
+Insurer only & 0.889\,$\pm$\,0.011 & 0.572\,$\pm$\,0.039 & 65.25\,$\pm$\,6.96 & 39.60\,$\pm$\,9.07 & 56.04\,$\pm$\,4.62 \\
+VFL: all three parties & 0.932\,$\pm$\,0.012 & 0.652\,$\pm$\,0.051 & 64.76\,$\pm$\,8.92 & 48.51\,$\pm$\,13.77 & 62.18\,$\pm$\,3.66 \\
+Inpatient: presence only & 0.906\,$\pm$\,0.016 & 0.572\,$\pm$\,0.064 & 67.44\,$\pm$\,19.79 & 38.81\,$\pm$\,23.13 & 57.43\,$\pm$\,3.83 \\
+Inpatient: presence + counts & 0.921\,$\pm$\,0.008 & 0.638\,$\pm$\,0.055 & 78.71\,$\pm$\,13.13 & 34.85\,$\pm$\,17.38 & 60.20\,$\pm$\,6.94 \\
+Inpatient: content only & 0.927\,$\pm$\,0.012 & 0.631\,$\pm$\,0.067 & 70.02\,$\pm$\,9.08 & 41.19\,$\pm$\,8.48 & 61.78\,$\pm$\,4.00 \\
+Inpatient: all features & 0.927\,$\pm$\,0.015 & 0.631\,$\pm$\,0.084 & 66.60\,$\pm$\,10.38 & 39.41\,$\pm$\,8.73 & 61.58\,$\pm$\,7.65 \\
+Outpatient: presence only & 0.887\,$\pm$\,0.017 & 0.539\,$\pm$\,0.024 & 62.72\,$\pm$\,14.16 & 34.85\,$\pm$\,16.11 & 54.26\,$\pm$\,3.86 \\
+Outpatient: presence + counts & 0.891\,$\pm$\,0.015 & 0.586\,$\pm$\,0.031 & 68.22\,$\pm$\,13.27 & 39.21\,$\pm$\,17.19 & 57.03\,$\pm$\,3.33 \\
+Outpatient: content only & 0.895\,$\pm$\,0.019 & 0.552\,$\pm$\,0.050 & 70.33\,$\pm$\,17.14 & 28.12\,$\pm$\,14.49 & 54.26\,$\pm$\,2.66 \\
+Outpatient: all features & 0.894\,$\pm$\,0.014 & 0.570\,$\pm$\,0.034 & 63.50\,$\pm$\,7.14 & 42.18\,$\pm$\,16.25 & 59.21\,$\pm$\,3.00 \\
+\bottomrule
+\end{tabular}
+\end{table}

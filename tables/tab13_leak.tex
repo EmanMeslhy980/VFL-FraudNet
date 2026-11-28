@@ -1,0 +1,15 @@
+\begin{table}[t]
+\centering\small
+\caption{Label leakage via backward gradients and Gaussian gradient perturbation (leakage = attacker ROC-AUC on epoch-1 gradient norms) (5 seeds).}
+\label{tab:tab13_leak}
+\begin{tabular}{lrrr}
+\toprule
+Model & Model ROC-AUC & Model PR-AUC & Leakage ROC-AUC \\
+\midrule
+Undefended ($\sigma_g=0$) & 0.932\,$\pm$\,0.012 & 0.652\,$\pm$\,0.051 & 0.862\,$\pm$\,0.044 \\
+$\sigma_g=0.5$ & 0.930\,$\pm$\,0.009 & 0.633\,$\pm$\,0.050 & 0.845\,$\pm$\,0.045 \\
+$\sigma_g=1$ & 0.931\,$\pm$\,0.008 & 0.649\,$\pm$\,0.054 & 0.800\,$\pm$\,0.039 \\
+$\sigma_g=2$ & 0.930\,$\pm$\,0.011 & 0.644\,$\pm$\,0.060 & 0.727\,$\pm$\,0.034 \\
+\bottomrule
+\end{tabular}
+\end{table}

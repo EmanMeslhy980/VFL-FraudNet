@@ -1,0 +1,14 @@
+\begin{table}[t]
+\centering\small
+\caption{Within-presence evaluation: ROC-AUC on test providers with and without inpatient claims. $\Delta$: VFL all three $-$ insurer only (seeds won); $p_{NB}$ Nadeau--Bengio.}
+\label{tab:tab7_within_presence}
+\begin{tabular}{lrrcccrr}
+\toprule
+Test providers & $n$ & Fraud \% & Insurer only & VFL ins.+inpat. & VFL all three & $\Delta$ (wins) & $p_{NB}$ \\
+\midrule
+All test providers & 1082 & 9.3 & 0.889\,$\pm$\,0.011 & 0.927\,$\pm$\,0.015 & 0.932\,$\pm$\,0.012 & +0.042 (5/5) & $<$0.001 \\
+With inpatient claims & 415 & 20.7 & 0.821\,$\pm$\,0.027 & 0.864\,$\pm$\,0.031 & 0.866\,$\pm$\,0.025 & +0.045 (5/5) & 0.031 \\
+Without inpatient claims & 667 & 2.3 & 0.874\,$\pm$\,0.086 & 0.900\,$\pm$\,0.068 & 0.898\,$\pm$\,0.050 & +0.023 (3/5) & 0.52 \\
+\bottomrule
+\end{tabular}
+\end{table}
